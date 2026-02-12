@@ -1,0 +1,4 @@
+# Ignorar arquivos temporários e sensíveis
+*.zip
+.env
+node_modules/
